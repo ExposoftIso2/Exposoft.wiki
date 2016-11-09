@@ -7,8 +7,9 @@ En nuestra empresa el **criterio de calidad**, exceptuando el proceso de desarro
 Seguimos el modelo de calidad del producto software ISO 25010 donde se definen una serie de categorías para la calidad del producto y otras para la calidad durante el uso del mismo.
 
 
-1. Calidad del Producto:
-* Aptitud funcional: grado en que un producto software satisfacen unas necesidades. La integridad, corrección y adecuación funcional son las condiciones que debe cumplir.
+**Calidad del Producto:**
+
+* Aptitud funcional: grado en que un producto software satisfacen unas necesidades. La integridad, corrección y adecuación funcional son las condiciones que debe cumplir. * 
 * Eficiencia: rendimiento en proporción a la cantidad de recursos utilizados.
 Compatibilidad: grado en el que puede intercambiar información con otro sistema.
 * Usabilidad: grado en que un producto puede ser utilizado por usuarios determinados, con la facilidad de su manejo y accesibilidad como características principales.
@@ -16,7 +17,9 @@ Compatibilidad: grado en el que puede intercambiar información con otro sistema
 * Seguridad: integridad, confidencialidad, no repudio y autenticación.
 * Capacidad de almacenamiento.
 * Portabilidad.
-2. Calidad el servicio:
+
+**Calidad el servicio:**
+
 * Eficacia: exactitud e integridad con la que los usuarios logran los objetivos especificados.
 * Eficiencia: los recursos necesarios usados para llevar a cabo una acción del sistema.
 * Satisfacción: medida de bienestar que tienen los usuarios con la utilización del producto.
