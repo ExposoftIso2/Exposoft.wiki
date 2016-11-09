@@ -1,8 +1,13 @@
 ## 10-2016
 [Acta 01-10-2016](https://drive.google.com/open?id=0BycbTIK7GFuQZ2pBX2lhcFB0SzA)
+
 [Acta 08-10-2016](https://drive.google.com/open?id=0BycbTIK7GFuQcHpSSVp6NE5aMkE)
+
 [Acta 24-10-2016](https://drive.google.com/open?id=0BycbTIK7GFuQWUpUMDdYNEJfSzA)
+
 [Acta 25-10-2016](https://drive.google.com/open?id=0BycbTIK7GFuQX1UzVUhWbDNSUlE)
+
 [Acta 28-10-2016](https://drive.google.com/open?id=0BycbTIK7GFuQSEFwUk84WWdhSjQ)
+
 
 ## 11-2016
