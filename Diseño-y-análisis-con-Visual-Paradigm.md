@@ -1,0 +1,1 @@
+[Diseño V.Paradigm 10/11/2016](https://drive.google.com/open?id=0BycbTIK7GFuQNUt2aXczQTFpUDA)
