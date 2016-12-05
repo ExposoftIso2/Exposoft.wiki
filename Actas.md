@@ -21,3 +21,7 @@
 [Acta 21-11-2016](https://drive.google.com/open?id=0BycbTIK7GFuQc2NmdUp4a2s0RHc)
 
 [Justificación de cambio de planificación](https://drive.google.com/open?id=0BycbTIK7GFuQeUdxVm4xNEhyXzQ)
+
+## 12-2016
+
+[Acta 5-12-2016](https://drive.google.com/open?id=0BycbTIK7GFuQY0hrSHl4b19qLVE)
