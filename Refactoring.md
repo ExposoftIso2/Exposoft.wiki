@@ -2,25 +2,29 @@
 
 Hemos revisado todas las clases en busca de "bad smells", es decir, partes de código que no nos gustaban ni convencían y se podían rehacer de manera que el código quede de una manera más limpia, simple e intuitiva. 
 
-Hemos dejado la clase con los siguientes métodos:
+Hemos creado una clase nueva "calculate" con los métodos amount y points:
 
-###Método points
+###Clase Calculate
 
-     private int points(int lInf1, int lSup1, int lSup2){
-		if(speed>=lInf1 && speed<=lSup1)
-			return 2;
-		else if (speed>=(lSup1+1) && speed<=lSup2)
-			return 4;
-		else if (speed>=(lSup2+1))
-			return 6;
-		
-		return 0;
+   package edu.uclm.esi.iso2.multas.domain;
+
+     public class Calculate {
+	private double speed;
+	private double maxSpeed;
+	private double lInf1;
+	private double lInf2;
+	private double lSup1;
+	private double lSup2;
+	
+	public Calculate(double speed, double maxSpeed, double lInf1, double lInf2, double lSup1, double lSup2) {
+		this.speed = speed;
+		this.maxSpeed = maxSpeed;
+		this.lInf1 = lInf1;
+		this.lInf2 = lInf2;
+		this.lSup1 = lSup1;
+		this.lSup2 = lSup2;
 	}
-
-
-###Método Amount
-
-     private int amount(int lInf1, int lInf2, int lSup1, int lSup2){
+	public int amount(){
 		if (speed<=maxSpeed)
 			return 0;
 		else if (speed>=(maxSpeed+1) && speed<=lInf1)
@@ -35,33 +39,18 @@ Hemos dejado la clase con los siguientes métodos:
 			return 600;
 		return -1;
 	}
-
-###Método calculateAmount
-
-     private int calculateAmount() {
-		if (maxSpeed==30) {
-			return amount(50, 60, 70, 80);
-		} else if (maxSpeed==40) {
-			return amount(60, 70, 80, 90);
-		} else if (maxSpeed==50) {
-			return amount(70, 80, 90, 100);
-		} else if (maxSpeed==60) {
-			return amount(90, 110, 120, 130);
-		} else if (maxSpeed==70) {
-			return amount(100, 120, 130, 140);
-		} else if (maxSpeed==80) {
-			return amount(110, 130, 140, 150);
-		} else if (maxSpeed==90) {
-			return amount(120, 140, 150, 160);
-		} else if (maxSpeed==100) {
-			return amount(130, 150, 160, 170);
-		} else if (maxSpeed==110) {
-			return amount(140, 160, 170, 180);
-		} else if (maxSpeed==120) {
-			return amount(150, 170, 180, 190);
-		}
+	
+	public int points(){
+		if(speed>=(lInf1+1) && speed<=lInf2)
+			return 2;
+		else if (speed>=(lInf2+1) && speed<=lSup1)
+			return 4;
+		else if (speed>=(lSup1+1))
+			return 6;
+		
 		return 0;
 	}
+     }
 
 Para dejarlo de una manera más estructurada, hemos agrupado todos los if y además hemos creado una serie de métodos ya que las velocidades y las multas se rigen según unos patrones correlativos, lo que nos ha permitido crear un método genérico.
 
