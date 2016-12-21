@@ -98,4 +98,93 @@ Otro error que hemos encontrado es que en ningún momento se considera a la hora
 
 Por último, con estos casos de prueba, el último error que hemos encontrado es que cuando, con un límite de velocidad de 30km/h vamos a más de 81km/h, el importe esperado era 600 pero el que se generaba era 6, simplemente hemos buscado dónde se calculaba y hemos cambiado el 6 por el 600
 
-Por último para conseguir un nivel de cobertura adecuado hemos realizado casos de prueba en los que se recorre todos los constructores de las clases, sus métodos hashcode() y algunos de sus métodos get() y set().
+Por último para conseguir un nivel de cobertura adecuado hemos realizado casos de prueba en los que se recorre todos los constructores de las clases, sus métodos hashcode() y algunos de sus métodos get() y set(). Son los siguientes
+
+  @Test
+    public void testVehicleEquals(){
+    	Vehicle vehicle1=new Vehicle("1996");
+    	assertNotNull(vehicle1);
+    	assertNotNull(vehicle1.getLicense());
+    	Vehicle vehicle2=new Vehicle("1997");
+    	assertFalse(vehicle1.equals(vehicle2));
+    	vehicle2.setLicense("1996");
+    	assertNotNull(vehicle2.getLicense());
+    	assertTrue(vehicle1.equals(vehicle2));
+    	assertTrue(vehicle1.equals(vehicle1));
+    	assertFalse(vehicle1.equals(null));
+    	assertFalse(vehicle1.equals(2));
+    }
+    @Test
+    public void testSanctionEquals(){
+    	Sanction sanction1=new Sanction();
+    	sanction1.setId(1996);
+    	assertNotNull(sanction1);
+    	assertNotNull(sanction1.getId());
+    	assertNotNull(sanction1.getDateOfReception());
+    	Sanction sanction2=new Sanction();
+    	sanction2.setId(1997);
+    	assertFalse(sanction1.equals(sanction2));
+    	sanction2.setId(1996);
+    	assertTrue(sanction1.equals(sanction2));
+    	assertTrue(sanction1.equals(sanction1));
+    	assertFalse(sanction1.equals(null));
+    	assertFalse(sanction1.equals(2));
+    
+    }
+    @Test
+    public void testSanctionHolderEquals(){
+    	SanctionHolder holder=new Driver();
+    	holder.setDni("DNI");
+    	holder.setName("NOMBRE");
+    	holder.setLastName("APELLIDOS");
+    	holder.setFullAddress("DIRECCION");
+    	holder.setId(1996);
+    	assertNotNull(holder.getDni());
+    	assertNotNull(holder.getName());
+    	assertNotNull(holder.getLastName());
+    	assertNotNull(holder.getFullAddress());
+    	assertNotNull(holder.getId());
+    	
+    	SanctionHolder holder2=new Driver("DNI2", "NOMBRE", "APELLIDOS", "DIRECCION");
+    	assertNotNull(holder2);
+    	
+    	assertFalse(holder.equals(holder2));
+    	
+    	holder2.setDni("DNI");
+    	assertTrue(holder.equals(holder2));
+    	assertTrue(holder.equals(holder));
+    	assertFalse(holder.equals(null));
+    	assertFalse(holder.equals(2));
+    }
+    @Test
+    public void testHashCodes(){
+    	Sanction sanction=new Sanction();
+    	assertNotNull(sanction);
+    	int hashCodeSanction=sanction.hashCode();
+    	assertNotNull(hashCodeSanction);
+    	
+    	Vehicle vehicle=new Vehicle();
+    	assertNotNull(vehicle);
+    	int hashCodeVehicle=vehicle.hashCode();
+    	assertNotNull(hashCodeVehicle);
+    	
+    	SanctionHolder holder= new Driver("DNI", "NOMBRE", "APELLIDOS", "DIRECCION");
+    	assertNotNull(holder);
+    	int hashCodeHolder=holder.hashCode();
+    	assertNotNull(hashCodeHolder);
+    	
+    }
+    @Test
+    public void testLimitError(){
+    	Manager m = Manager.get();
+    	int idInquiry = m.openInquiry("0000", 30, "Ciudad Real", 66);
+    	GeneralDao <Inquiry>dao = new GeneralDao<>();
+    	Inquiry i=dao.findById(Inquiry.class, idInquiry);
+    	//comprobacion de que se genera la inquiry
+    	assertNotNull(i);
+    	Sanction s= m.identifyDriver(idInquiry, "5000000");
+
+    	//comprobacion sancion correcta
+    	System.out.println(s.getAmount());
+    	assertTrue(s.getPoints()==-1);
+    }
