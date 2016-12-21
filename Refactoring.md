@@ -4,7 +4,7 @@ Hemos revisado todas las clases en busca de "bad smells", es decir, partes de c�
 
 Hemos dejado la clase con los siguientes métodos:
 
-### Método points
+#Método points
 
      private int points(int lInf1, int lSup1, int lSup2){
 		if(speed>=lInf1 && speed<=lSup1)
@@ -18,9 +18,9 @@ Hemos dejado la clase con los siguientes métodos:
 	}
 
 
-### Método Amount
+#Método Amount
 
-private int amount(int lInf1, int lInf2, int lSup1, int lSup2){
+     private int amount(int lInf1, int lInf2, int lSup1, int lSup2){
 		if (speed<=maxSpeed)
 			return 0;
 		else if (speed>=(maxSpeed+1) && speed<=lInf1)
@@ -36,9 +36,9 @@ private int amount(int lInf1, int lInf2, int lSup1, int lSup2){
 		return -1;
 	}
 
-###Método calculateAmount
+#Método calculateAmount
 
-private int calculateAmount() {
+     private int calculateAmount() {
 		if (maxSpeed==30) {
 			return amount(50, 60, 70, 80);
 		} else if (maxSpeed==40) {
