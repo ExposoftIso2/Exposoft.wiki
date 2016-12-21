@@ -97,3 +97,5 @@ Otro error que hemos encontrado es que en ningún momento se considera a la hora
 
 
 Por último, con estos casos de prueba, el último error que hemos encontrado es que cuando, con un límite de velocidad de 30km/h vamos a más de 81km/h, el importe esperado era 600 pero el que se generaba era 6, simplemente hemos buscado dónde se calculaba y hemos cambiado el 6 por el 600
+
+Por último para conseguir un nivel de cobertura adecuado hemos realizado casos de prueba en los que se recorre todos los constructores de las clases, sus métodos hashcode() y algunos de sus métodos get() y set().
