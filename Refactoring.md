@@ -6,8 +6,7 @@ Hemos creado una clase nueva "calculate" con los métodos amount y points:
 
 ###Clase Calculate
 
-   package edu.uclm.esi.iso2.multas.domain;
-
+     package edu.uclm.esi.iso2.multas.domain;
      public class Calculate {
 	private double speed;
 	private double maxSpeed;
