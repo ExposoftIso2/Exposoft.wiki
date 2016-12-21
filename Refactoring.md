@@ -6,7 +6,7 @@ Hemos dejado la clase con los siguientes métodos:
 
 ### Método points
 
-private int points(int lInf1, int lSup1, int lSup2){
+     private int points(int lInf1, int lSup1, int lSup2){
 		if(speed>=lInf1 && speed<=lSup1)
 			return 2;
 		else if (speed>=(lSup1+1) && speed<=lSup2)
