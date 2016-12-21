@@ -51,6 +51,35 @@ Hemos creado una clase nueva "calculate" con los métodos amount y points:
 	}
      }
 
+Además, se han hecho modificaciones en los siguientes métodos de la clase Inquiry:
+
+       private int calculatePoints(){
+		Calculate c;
+		if(maxSpeed%10!=0)
+			return -1;
+		else if(maxSpeed==30 || maxSpeed==40 || maxSpeed==50){
+			c=new Calculate(speed, maxSpeed, maxSpeed+20, maxSpeed+30, maxSpeed+40, maxSpeed+50);
+		}
+		else{
+			c=new Calculate(speed, maxSpeed, maxSpeed+30, maxSpeed+50, maxSpeed+60, maxSpeed+70);
+		}
+		return c.points();
+	}
+
+	private int calculateAmount(){
+		Calculate c;
+		if(maxSpeed%10!=0){
+			return -1;
+		}
+		else if(maxSpeed==30 || maxSpeed==40 || maxSpeed==50){
+			c=new Calculate(speed, maxSpeed, maxSpeed+20, maxSpeed+30, maxSpeed+40, maxSpeed+50);
+		}
+		else{
+			c=new Calculate(speed, maxSpeed, maxSpeed+30, maxSpeed+50, maxSpeed+60, maxSpeed+70);
+		}
+		return c.amount();
+	}
+
 Para dejarlo de una manera más estructurada, hemos agrupado todos los if y además hemos creado una serie de métodos ya que las velocidades y las multas se rigen según unos patrones correlativos, lo que nos ha permitido crear un método genérico.
 
 Estos nuevos fragmentos de código han superado con éxito los Casos de Prueba a los que sometimos al código original, por lo que hemos decido dar por buenas las modificaciones.
