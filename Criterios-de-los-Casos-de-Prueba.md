@@ -1,7 +1,8 @@
 Para realizar los casos de prueba, nos hemos centrado en la tabla de sanciones que impone la DGT:
 
-![Tabla de sanciones]([Foto](https://drive.google.com/open?id=0BycbTIK7GFuQMnlvMW5iX0N4Q28))
-(La imagen se puede encontrar en el enunciado de la práctica)
+![Tabla de sanciones](La imagen se puede encontrar en el enunciado de la práctica)
+
+([Foto](https://drive.google.com/open?id=0BycbTIK7GFuQMnlvMW5iX0N4Q28))
 
 Con la tabla en la mano, hemos cogido cada una de las columnas, 30, 40... hasta 120, y por cada una de éstas hemos realizado un casos de prueba que revise que todas las sanciones tanto económicas como a nivel de puntos se aplican correctamente.
 
