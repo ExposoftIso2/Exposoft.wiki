@@ -1,0 +1,2 @@
+En las últimas fases del proyecto hemos ido bastante justo de tiempo para cumplir con la fecha de entrega, y por supuesto de nuestra "optimista" planificación, y cometimos el error de comenzar el testing en la misma rama máster del proyecto. 
+Nos hemos dado cuenta del fallo tarde, por lo que hemos creado tarde una rama test con la misma versión, la 1.18.5 que tiene la rama máster.
